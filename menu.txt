@@ -1,0 +1,4 @@
+Makanan;Nasi Padang;15000.0
+Minuman;Jus Alpukat;20000.0
+Diskon;Diskon 10%;0.0
+Diskon;Belanja lebih dari 50000 ;0.0

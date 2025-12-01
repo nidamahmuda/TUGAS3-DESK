@@ -1,0 +1,4 @@
+=== STRUK PEMBAYARAN ===
+Nasi Padang - Rp 15000.0
+Jus Alpukat - Rp 20000.0
+TOTAL AKHIR: Rp 35000.0
